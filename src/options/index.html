@@ -24,12 +24,18 @@
       <div class="setting">
         <div class="setting__copy">
           <label class="setting__title" for="include-answers">Include puzzle answers</label>
-          <p class="setting__description">
+          <p id="include-answers-description" class="setting__description">
             Add each solved answer below its puzzle part in the exported Markdown.
           </p>
         </div>
-        <label class="toggle" aria-label="Include puzzle answers in exported Markdown">
-          <input id="include-answers" type="checkbox" role="switch" disabled>
+        <label class="toggle">
+          <input
+            id="include-answers"
+            type="checkbox"
+            role="switch"
+            aria-describedby="include-answers-description"
+            disabled
+          >
           <span class="toggle__track" aria-hidden="true">
             <span class="toggle__thumb"></span>
           </span>

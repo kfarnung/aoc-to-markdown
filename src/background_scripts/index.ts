@@ -56,6 +56,7 @@ runtime.onInstalled.addListener(() => {
 
 runtime.onStartup.addListener(() => {
   action.disable();
+  createSettingsMenu();
 });
 
 action.onClicked.addListener(() => {

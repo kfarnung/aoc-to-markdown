@@ -31,10 +31,10 @@ fixes.
 
 ### Manual testing
 
-### Firefox
+#### Firefox
 
 - `npm start`
 
-### Chrome
+#### Chrome
 
 Enable developer mode and load the `addon` directory as an unpacked extension.

@@ -20,8 +20,7 @@ Install from [Add-ons for Firefox](https://addons.mozilla.org/en-US/firefox/addo
 ## Settings
 
 Right-click the extension's toolbar icon and choose **Settings...** to open its
-options page. Enable
-**Include puzzle answers in exported Markdown** to add available answers after
+options page. Enable **Include puzzle answers** to add available answers after
 their corresponding puzzle parts. This is off by default. The preference uses
 your browser's extension sync storage and can sync across devices when browser
 sync is enabled; answers themselves are not stored by the extension.

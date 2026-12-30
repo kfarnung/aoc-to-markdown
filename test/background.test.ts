@@ -59,6 +59,24 @@ describe("extension settings menu", () => {
     await vi.waitFor(() => expect(mocks.runtime.openOptionsPage).toHaveBeenCalledOnce());
   });
 
+  it("recreates the settings menu item on browser startup", async () => {
+    await import("../src/background_scripts");
+
+    const onStartup = mocks.runtime.onStartup.addListener.mock.calls[0][0];
+    onStartup();
+    await vi.waitFor(() => expect(mocks.contextMenus.create).toHaveBeenCalledOnce());
+
+    expect(mocks.action.disable).toHaveBeenCalledOnce();
+    expect(mocks.contextMenus.create).toHaveBeenCalledWith(
+      {
+        id: "open-settings",
+        title: "Settings...",
+        contexts: ["action"],
+      },
+      expect.any(Function),
+    );
+  });
+
   it("ignores other menu items", async () => {
     await import("../src/background_scripts");
 
