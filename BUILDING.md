@@ -27,10 +27,14 @@ fixes.
 
 ## Test
 
-### Firefox
+- Run `npm test` for automated tests.
+
+### Manual testing
+
+#### Firefox
 
 - `npm start`
 
-### Chrome
+#### Chrome
 
 Enable developer mode and load the `addon` directory as an unpacked extension.
